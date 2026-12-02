@@ -1,0 +1,31 @@
+# Geospatial datasets
+data/
+*.tif
+*.tiff
+*.zip
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+
+# Temporary files and backups
+*.bak
+*.tmp
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,4 @@
+Name: uav-geoint
+Version: 0.1.0
+Author: Ibrahim Kabore
+License: Apache-2.0

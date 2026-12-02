@@ -1,0 +1,2 @@
+CONTAINER                          REPOSITORY                       TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+uav-geoint-deployment-v010-app-1   uav-geoint-deployment-v010-app   latest              linux/amd64         1007d58c763f        524MB               2 minutes ago

@@ -1,0 +1,45 @@
+name: UAV-GEOINT CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Build and test container
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t uav-geoint-test .
+
+      - name: Verify Python dependencies
+        run: |
+          docker run --rm --entrypoint python \
+            uav-geoint-test -m pip check
+
+      - name: Verify application imports
+        run: |
+          docker run --rm --entrypoint python \
+            uav-geoint-test \
+            -c "import rasterio; import webapp"
+
+      - name: Run automated tests
+        run: |
+          docker run --rm --entrypoint python \
+            uav-geoint-test -m pytest -q \
+            -p no:cacheprovider \
+            /app/sdk/tests /app/api/tests
+
+      - name: Verify CLI
+        run: |
+          docker run --rm --entrypoint uav-geoint \
+            uav-geoint-test --help

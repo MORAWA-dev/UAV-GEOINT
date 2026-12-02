@@ -1,0 +1,2 @@
+CONTAINER ID   NAME                               CPU %     MEM USAGE / LIMIT    MEM %     NET I/O         BLOCK I/O   PIDS
+6b8c0b503110   uav-geoint-deployment-v010-app-1   0.42%     441.6MiB / 3.82GiB   11.29%    177kB / 2.6MB   0B / 0B     6

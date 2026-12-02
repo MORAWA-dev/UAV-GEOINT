@@ -1,0 +1,2 @@
+# UAV-GEOINT 0.1.0
+Initial local software package for STAC discovery, raster inspection, six spectral indices and verified COG conversion. Install with `pip install -e '.[dev]'`, run `uav-geoint --help` and `pytest -q`. No raw imagery or credentials included. Terrain, model inference, API and deployment are future modules. Spectral calculations assume the verified ODM seven-band layout and camera-calibrated inputs, not independently validated reflectance. Do not publish data without checking its license and provenance.

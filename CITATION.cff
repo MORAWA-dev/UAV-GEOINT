@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "UAV-GEOINT: Multispectral UAV Geospatial Intelligence Platform"
+type: software
+authors:
+  - given-names: Ibrahim
+    family-names: Kabore
+    orcid: "https://orcid.org/0009-0006-1008-5628"
+version: "0.1.0"
+license: Apache-2.0
+abstract: >-
+  A research and engineering platform integrating
+  multispectral UAV photogrammetry, spectral and structural
+  analysis, machine learning, cloud-native geospatial data
+  engineering, and containerized information services.
+keywords:
+  - UAV
+  - remote sensing
+  - photogrammetry
+  - multispectral imagery
+  - precision agriculture
+  - geospatial intelligence
+  - machine learning
+  - OpenDroneMap
+  - STAC
+  - Cloud Optimized GeoTIFF
+  - geospatial engineering
