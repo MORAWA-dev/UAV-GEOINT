@@ -328,8 +328,7 @@ These results do not establish:
 - Long-duration operational reliability.
 - Public cloud deployment reliability.
 
-Remote GitHub Actions execution remains
-to be verified.
+Remote GitHub Actions CI passed on commit `8fed871` in 54 seconds.
 
 ## 19. Recommended Future Validation
 
@@ -365,4 +364,3 @@ engineering development.
 Operational scientific, agricultural and
 commercial claims require additional
 independent validation.
-

@@ -29,3 +29,6 @@ venv/
 !.env.example
 *.pem
 *.key
+
+# Full-resolution demonstration originals
+/docs/images/*.png

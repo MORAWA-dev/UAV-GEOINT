@@ -30,3 +30,23 @@ specified.
 Third-party material retains its applicable
 copyright and licensing conditions.
 
+## Demonstration Screenshot Licensing
+
+The six demonstration screenshots under
+`docs/images/optimized/` are distributed under
+CC BY 4.0 for the author's original contributions.
+
+Underlying imagery originates from the Buergewald
+multispectral UAV dataset:
+
+https://github.com/idt-fhac/odm_data_buergewald
+
+Upstream CC0 rights and applicable third-party rights
+remain unaffected.
+
+Attribution:
+Ibrahim Kabore, UAV-GEOINT.
+
+This authorization does not extend to redistribution
+of the complete processed raster dataset or prebuilt
+container images.

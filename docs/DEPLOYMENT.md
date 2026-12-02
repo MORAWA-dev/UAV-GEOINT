@@ -586,4 +586,3 @@ The following remain unverified:
 The current deployment is intended for
 research, engineering demonstration and
 further software development.
-

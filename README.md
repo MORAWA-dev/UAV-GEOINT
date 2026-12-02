@@ -8,6 +8,11 @@
 ![Tests](https://img.shields.io/badge/local_tests-5_passed-green)
 ![Status](https://img.shields.io/badge/status-research_prototype-orange)
 
+
+[![CI](https://github.com/MORAWA-dev/UAV-GEOINT/actions/workflows/ci.yml/badge.svg)](https://github.com/MORAWA-dev/UAV-GEOINT/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/MORAWA-dev/UAV-GEOINT)](https://github.com/MORAWA-dev/UAV-GEOINT/releases)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 ## Overview
 
 UAV-GEOINT is a research and engineering platform for transforming
@@ -21,6 +26,41 @@ development.
 
 Its primary application is high-resolution agricultural and
 environmental monitoring.
+
+
+## Application Demonstration
+
+![UAV-GEOINT interactive geospatial dashboard](docs/images/optimized/01_dashboard_rgb.jpg)
+
+The interactive application provides access to
+multispectral orthomosaics, elevation models,
+spectral indices, classification products and
+raster statistics.
+
+[Explore the complete demonstration gallery](docs/DEMONSTRATION.md).
+
+## Project Highlights
+
+| Metric | Result |
+|---|---:|
+| Completed photogrammetric experiments | 3 |
+| Largest processed image subset | 1,500 images |
+| Largest reconstructed footprint | 6,188.76 m² |
+| Nominal spatial resolution | 5 cm |
+| Scientific predictors | 16 |
+| Random Forest configurations | 4 |
+| Cloud Optimized GeoTIFF assets | 34 |
+| STAC Items | 3 |
+| REST API paths | 7 |
+| Automated tests | 5 passed |
+| Remote GitHub Actions CI | Passed |
+| Independent archive deployment | Passed |
+
+The classification experiments use image-derived
+reference labels. The results do not establish
+independent field accuracy or cross-site generalization.
+
+Original imagery: [Buergewald UAV dataset](https://github.com/idt-fhac/odm_data_buergewald).
 
 ## Objectives
 
@@ -364,8 +404,8 @@ Complete bit-for-bit build reproducibility has not been established.
 The base image digest, OS packages and package artifact hashes
 are not fully locked.
 
-The GitHub Actions workflow has been configured and simulated
-locally. Remote CI execution remains to be verified.
+The GitHub Actions workflow passed its first remote execution
+on the initial release commit 8fed871 in 54 seconds.
 
 ## Limitations
 
@@ -418,11 +458,15 @@ Potential future development:
 Version 0.1.0 represents the first validated local deployment
 of the UAV-GEOINT research prototype.
 
-Software licensing, dataset redistribution terms and citation
-metadata must be finalized before public release.
+Version 0.1.0 has been published as a source-only release.
+Software licensing and citation metadata are available.
+Processed dataset and prebuilt container redistribution
+remain subject to separate review.
 
 
 ## Documentation
+
+- [Demonstration Gallery](docs/DEMONSTRATION.md)
 
 - [System Architecture](docs/ARCHITECTURE.md)
 - [Scientific Methodology](docs/METHODOLOGY.md)
@@ -500,4 +544,3 @@ the open-source scientific software community.
 
 See [AUTHORS.md](AUTHORS.md) for contribution
 and AI-assisted development information.
-

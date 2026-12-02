@@ -1,5 +1,30 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Six optimized application demonstration screenshots.
+- Dedicated scientific and technical demonstration gallery.
+- README project highlights and application preview.
+- Live GitHub Actions and release badges.
+- Explicit licensing terms for demonstration screenshots.
+
+### Verified
+
+- Public source-only GitHub publication.
+- Successful remote GitHub Actions CI on commit `8fed871`.
+- Annotated version tag `v0.1.0`.
+- Independent archive deployment validation.
+
+### Distribution
+
+- Original v0.1.0 release artifacts remain unchanged.
+- Demonstration screenshots are authorized for distribution.
+- Processed raster dataset and prebuilt container image
+  redistribution remain deferred.
+
+
 All notable changes to UAV-GEOINT are documented
 in this file.
 
@@ -136,4 +161,3 @@ Potential future versions may introduce:
 
 These items represent proposed development directions,
 not implemented features or committed release dates.
-

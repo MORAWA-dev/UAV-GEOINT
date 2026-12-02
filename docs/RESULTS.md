@@ -375,7 +375,7 @@ a modular software architecture.
 | Automated SDK and API tests | 5 passed |
 | Dataset-independent container tests | Passed |
 | Docker deployment | Passed |
-| Remote GitHub Actions execution | Pending |
+| Remote GitHub Actions execution | Passed (54 s, commit `8fed871`) |
 
 The software serves previously computed scientific
 products.
@@ -502,4 +502,3 @@ and interactive software delivery.
 The first release establishes a validated local
 research prototype and a foundation for further
 scientific investigation and application development.
-
